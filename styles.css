@@ -343,11 +343,28 @@ button {
 }
 
 .cert-badges{
-  display:flex;
-  gap:10px;
-  margin-bottom:14px;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 10px;
+  margin-bottom: 14px;
 }
 
+.cert-badge{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  background: #f5f7fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.cert-badge img{
+  width: 1em;
+  height: 1em;
+  opacity: 0.8;
+}
 .cert-badge{
   display:flex;
   align-items:center;
@@ -666,5 +683,11 @@ button {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+  }
+}
+
+@media (max-width: 640px){
+  .cert-badges{
+    grid-template-columns: repeat(2, auto);
   }
 }
