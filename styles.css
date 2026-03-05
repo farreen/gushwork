@@ -629,6 +629,9 @@ button {
   .price-card {
     grid-template-columns: minmax(0, 1fr);
   }
+  .zoom-preview{
+    display:none;
+  }
 }
 
 @media (max-width: 768px) {
